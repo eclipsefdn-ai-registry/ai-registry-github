@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.github/gh-pr-artifact",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/github/gh-pr-artifact.git",
+    "path": "skills/gh-pr-artifact"
+  }
+}
